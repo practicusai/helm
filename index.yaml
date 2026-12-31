@@ -16,20 +16,6 @@ entries:
     - practicus-airflow-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:39.654677-08:00"
-    dependencies:
-    - name: airflow
-      repository: https://airflow.apache.org
-      version: 1.22.0
-    description: Practicus AI Airflow Service
-    digest: b89b7bd2d7423487ec29d8617f961e53570b4e8bbb5b912e56e17929fbe65f5e
-    name: practicus-airflow
-    type: application
-    urls:
-    - dev/practicus-airflow-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:39.634071-08:00"
     dependencies:
@@ -41,7 +27,7 @@ entries:
     name: practicus-airflow
     type: application
     urls:
-    - dev/practicus-airflow-26.4.2.tgz
+    - practicus-airflow-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -58,20 +44,6 @@ entries:
     - practicus-airflow-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:39.613709-08:00"
-    dependencies:
-    - name: airflow
-      repository: https://airflow.apache.org
-      version: 1.20.0
-    description: Practicus AI Airflow Service
-    digest: 2e91a5eeb171ee17b5a4ab1195abc3910eb89e49fe04c7d58f1425b7c3ebb2af
-    name: practicus-airflow
-    type: application
-    urls:
-    - dev/practicus-airflow-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:37.981729-08:00"
     dependencies:
@@ -84,20 +56,6 @@ entries:
     type: application
     urls:
     - practicus-airflow-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:39.594936-08:00"
-    dependencies:
-    - name: airflow
-      repository: https://airflow.apache.org
-      version: 1.16.0
-    description: Practicus AI Airflow Service
-    digest: ca7747829e973577b61662c8dd7e942f77e1133286eba44f21e2fff1a5e0ed5c
-    name: practicus-airflow
-    type: application
-    urls:
-    - dev/practicus-airflow-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
     appVersion: 25.5.4
@@ -113,20 +71,6 @@ entries:
     urls:
     - practicus-airflow-25.5.4.tgz
     version: 25.5.4
-  - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:39.578441-08:00"
-    dependencies:
-    - name: airflow
-      repository: https://airflow.apache.org
-      version: 1.16.0
-    description: Practicus AI Airflow Service
-    digest: b7333147486d6c87f1509c8e97244d46b32078911c40e33ef0f2347501bb5973
-    name: practicus-airflow
-    type: application
-    urls:
-    - dev/practicus-airflow-25.5.4.tgz
-    version: 25.5.4
   practicus-console:
   - apiVersion: v2
     appVersion: 26.4.3
@@ -139,16 +83,6 @@ entries:
     - practicus-console-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:39.665573-08:00"
-    description: Practicus AI management console
-    digest: 091e06500985ba28f86cb5e5e0987388405777891564a436e9e002f3e54d4d50
-    name: practicus-console
-    type: application
-    urls:
-    - dev/practicus-console-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:39.663565-08:00"
     description: Practicus AI management console
@@ -156,7 +90,7 @@ entries:
     name: practicus-console
     type: application
     urls:
-    - dev/practicus-console-26.4.2.tgz
+    - practicus-console-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -169,16 +103,6 @@ entries:
     - practicus-console-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:39.661508-08:00"
-    description: Practicus AI management console
-    digest: 84209f05788f5b43d7ec1f1d9dd3ed84a9cd27172274cc758a3f0cf4d28b1b5e
-    name: practicus-console
-    type: application
-    urls:
-    - dev/practicus-console-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:38.02505-08:00"
     description: Practicus AI management console
@@ -189,16 +113,6 @@ entries:
     - practicus-console-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:39.659459-08:00"
-    description: Practicus AI management console
-    digest: 9073e2a1470d5ac016b5309a3f7de4dd8ebc59171d45877177cc76b053857fd3
-    name: practicus-console
-    type: application
-    urls:
-    - dev/practicus-console-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
     appVersion: 25.5.4
     created: "2026-11-13T11:25:39.657352-08:00"
     description: Practicus AI management console
@@ -206,7 +120,7 @@ entries:
     name: practicus-console
     type: application
     urls:
-    - dev/practicus-console-25.5.4.tgz
+    - practicus-console-25.5.4.tgz
     version: 25.5.4
   practicus-gitea:
   - apiVersion: v2
@@ -227,23 +141,6 @@ entries:
     - practicus-gitea-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:39.827411-08:00"
-    dependencies:
-    - name: gitea
-      repository: https://dl.gitea.com/charts/
-      version: 12.7.0
-    - name: actions
-      repository: https://dl.gitea.com/charts/
-      version: 0.1.2
-    description: Practicus AI Git Service
-    digest: 0849cc2e31ab137df73f3d5731151cd9577fa86029e3bfbd5f1afa6d1edeff06
-    name: practicus-gitea
-    type: application
-    urls:
-    - dev/practicus-gitea-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:39.793786-08:00"
     dependencies:
@@ -258,7 +155,7 @@ entries:
     name: practicus-gitea
     type: application
     urls:
-    - dev/practicus-gitea-26.4.2.tgz
+    - practicus-gitea-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -278,23 +175,6 @@ entries:
     - practicus-gitea-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:39.761977-08:00"
-    dependencies:
-    - name: gitea
-      repository: https://dl.gitea.com/charts/
-      version: 12.6.0
-    - name: actions
-      repository: https://dl.gitea.com/charts/
-      version: 0.1.1
-    description: Practicus AI Git Service
-    digest: 684a012d9fd385f2cedb291c832618cbde5b3e89d067d07223eb3b415cf1c4d7
-    name: practicus-gitea
-    type: application
-    urls:
-    - dev/practicus-gitea-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:38.094538-08:00"
     dependencies:
@@ -310,23 +190,6 @@ entries:
     type: application
     urls:
     - practicus-gitea-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:39.729722-08:00"
-    dependencies:
-    - name: gitea
-      repository: https://dl.gitea.com/charts/
-      version: 12.5.0
-    - name: actions
-      repository: https://dl.gitea.com/charts/
-      version: 0.0.3
-    description: Practicus AI Git Service
-    digest: d436cbd31e5fd39b115b5ead425fb49cf07e3f870d69a34a00fed141693255b4
-    name: practicus-gitea
-    type: application
-    urls:
-    - dev/practicus-gitea-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
     appVersion: 25.5.4
@@ -345,23 +208,6 @@ entries:
     urls:
     - practicus-gitea-25.5.4.tgz
     version: 25.5.4
-  - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:39.697539-08:00"
-    dependencies:
-    - name: gitea
-      repository: https://dl.gitea.com/charts/
-      version: 12.5.0
-    - name: actions
-      repository: https://dl.gitea.com/charts/
-      version: 0.0.3
-    description: Practicus AI Git Service
-    digest: 75e9ae43229bcdec0268c534c56c5b52e211bfdb7aa47dbcd79f059d946ea8f6
-    name: practicus-gitea
-    type: application
-    urls:
-    - dev/practicus-gitea-25.5.4.tgz
-    version: 25.5.4
   practicus-harbor:
   - apiVersion: v2
     appVersion: 26.4.3
@@ -378,20 +224,6 @@ entries:
     - practicus-harbor-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:39.854655-08:00"
-    dependencies:
-    - name: harbor
-      repository: https://helm.goharbor.io
-      version: 1.18.4
-    description: Practicus AI Harbor Container Registry Service
-    digest: 43df6e7081ac06be039ef7b2fec93df3fb5be72761d5216767b8b44262b552fc
-    name: practicus-harbor
-    type: application
-    urls:
-    - dev/practicus-harbor-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:39.849637-08:00"
     dependencies:
@@ -403,7 +235,7 @@ entries:
     name: practicus-harbor
     type: application
     urls:
-    - dev/practicus-harbor-26.4.2.tgz
+    - practicus-harbor-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -420,20 +252,6 @@ entries:
     - practicus-harbor-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:39.844313-08:00"
-    dependencies:
-    - name: harbor
-      repository: https://helm.goharbor.io
-      version: 1.18.3
-    description: Practicus AI Harbor Container Registry Service
-    digest: 0c6befe92421674d07b39e0b3dfba65817537000e1e00aac8521846920731ef9
-    name: practicus-harbor
-    type: application
-    urls:
-    - dev/practicus-harbor-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:38.172454-08:00"
     dependencies:
@@ -448,20 +266,6 @@ entries:
     - practicus-harbor-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:39.839513-08:00"
-    dependencies:
-    - name: harbor
-      repository: https://helm.goharbor.io
-      version: 1.18.2
-    description: Practicus AI Harbor Container Registry Service
-    digest: b1056ac368c4dadcda6d122170e1daed545a3c62868c8e68b806bf8cc8313c61
-    name: practicus-harbor
-    type: application
-    urls:
-    - dev/practicus-harbor-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
     appVersion: 25.5.4
     created: "2026-11-13T11:25:38.166878-08:00"
     dependencies:
@@ -474,20 +278,6 @@ entries:
     type: application
     urls:
     - practicus-harbor-25.5.4.tgz
-    version: 25.5.4
-  - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:39.832465-08:00"
-    dependencies:
-    - name: harbor
-      repository: https://helm.goharbor.io
-      version: 1.18.2
-    description: Practicus AI Harbor Container Registry Service
-    digest: 864b66e17a050cb9fb0c12763d3d0edd6ea72ffa69df104f5e7c6028a6f7e1f7
-    name: practicus-harbor
-    type: application
-    urls:
-    - dev/practicus-harbor-25.5.4.tgz
     version: 25.5.4
   practicus-headlamp:
   - apiVersion: v2
@@ -505,20 +295,6 @@ entries:
     - practicus-headlamp-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:39.861622-08:00"
-    dependencies:
-    - name: headlamp
-      repository: https://kubernetes-sigs.github.io/headlamp/
-      version: 0.46.0
-    description: Practicus AI Headlamp Service
-    digest: 9c1e56de89d41a9435eff3769eb5ee7409800e5e642ba546aed74bd73c9422fa
-    name: practicus-headlamp
-    type: application
-    urls:
-    - dev/practicus-headlamp-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:39.857701-08:00"
     dependencies:
@@ -530,7 +306,7 @@ entries:
     name: practicus-headlamp
     type: application
     urls:
-    - dev/practicus-headlamp-26.4.2.tgz
+    - practicus-headlamp-26.4.2.tgz
     version: 26.4.2
   practicus-home:
   - apiVersion: v2
@@ -544,16 +320,6 @@ entries:
     - practicus-home-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:39.86399-08:00"
-    description: Practicus AI Home
-    digest: c652226c0a67406d7d8d7a63e3991b4a7d8f39ddff4f4fbd4cafaf09bd0492d6
-    name: practicus-home
-    type: application
-    urls:
-    - dev/practicus-home-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:38.190331-08:00"
     description: Practicus AI Home
@@ -562,16 +328,6 @@ entries:
     type: application
     urls:
     - practicus-home-26.4.2.tgz
-    version: 26.4.2
-  - apiVersion: v2
-    appVersion: 26.4.2
-    created: "2026-11-13T11:25:39.863554-08:00"
-    description: Practicus AI Home
-    digest: a04d8fd5d5e789ce40b48d8516fbd5cc221f27983a76bacc1d9d03df14b8222f
-    name: practicus-home
-    type: application
-    urls:
-    - dev/practicus-home-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -584,16 +340,6 @@ entries:
     - practicus-home-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:39.86308-08:00"
-    description: Practicus AI Home
-    digest: dd8c75eab91ab5e7bc0533ad600ab745db4db6f76be47bc1ff7242cbae336f23
-    name: practicus-home
-    type: application
-    urls:
-    - dev/practicus-home-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:38.188652-08:00"
     description: Practicus AI Home
@@ -604,16 +350,6 @@ entries:
     - practicus-home-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:39.862523-08:00"
-    description: Practicus AI Home
-    digest: 4c6286910aa301a614b3f7173af0c3a391ddd4be798a4cffd00799f8f6cfbd44
-    name: practicus-home
-    type: application
-    urls:
-    - dev/practicus-home-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
     appVersion: 25.5.4
     created: "2026-11-13T11:25:39.862101-08:00"
     description: Practicus AI Home
@@ -621,7 +357,7 @@ entries:
     name: practicus-home
     type: application
     urls:
-    - dev/practicus-home-25.5.4.tgz
+    - practicus-home-25.5.4.tgz
     version: 25.5.4
   - apiVersion: v2
     appVersion: 24.8.0
@@ -645,16 +381,6 @@ entries:
     - practicus-langflow-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:39.867024-08:00"
-    description: Practicus AI Langflow Service
-    digest: 64c0bbf45ce088011306a71b634dfb8026a39b495f9786e1b145f65c2e6de14c
-    name: practicus-langflow
-    type: application
-    urls:
-    - dev/practicus-langflow-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:39.866415-08:00"
     description: Practicus AI Langflow Service
@@ -662,7 +388,7 @@ entries:
     name: practicus-langflow
     type: application
     urls:
-    - dev/practicus-langflow-26.4.2.tgz
+    - practicus-langflow-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -675,16 +401,6 @@ entries:
     - practicus-langflow-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:39.865814-08:00"
-    description: Practicus AI Langflow Service
-    digest: bb3093bc9d367a06f0555c161e614506172165ed1f2a60d3853b159c8c30c318
-    name: practicus-langflow
-    type: application
-    urls:
-    - dev/practicus-langflow-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:38.193903-08:00"
     description: Practicus AI Langflow Service
@@ -695,16 +411,6 @@ entries:
     - practicus-langflow-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:39.865214-08:00"
-    description: Practicus AI Langflow Service
-    digest: 7cb39d24c91fc829194d750fe710ef43dd8a9e9f688472b08b0a39bd76c7e57f
-    name: practicus-langflow
-    type: application
-    urls:
-    - dev/practicus-langflow-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
     appVersion: 25.5.4
     created: "2026-11-13T11:25:38.192793-08:00"
     description: Practicus AI Langflow Service
@@ -713,16 +419,6 @@ entries:
     type: application
     urls:
     - practicus-langflow-25.5.4.tgz
-    version: 25.5.4
-  - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:39.864605-08:00"
-    description: Practicus AI Langflow Service
-    digest: 4b98a41c8e351b12f3b87e1d008dbf08cb954b09186a55d97a2e62d8d89d2417
-    name: practicus-langflow
-    type: application
-    urls:
-    - dev/practicus-langflow-25.5.4.tgz
     version: 25.5.4
   practicus-langfuse:
   - apiVersion: v2
@@ -740,20 +436,6 @@ entries:
     - practicus-langfuse-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:39.994921-08:00"
-    dependencies:
-    - name: langfuse
-      repository: https://langfuse.github.io/langfuse-k8s
-      version: 2.1.7
-    description: Practicus AI LangFuse
-    digest: 3b94aca1d9ab1e8426152cead63bae8bb060e1081239c67c1d22d3299b5bd7e7
-    name: practicus-langfuse
-    type: application
-    urls:
-    - dev/practicus-langfuse-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:39.981194-08:00"
     dependencies:
@@ -765,7 +447,7 @@ entries:
     name: practicus-langfuse
     type: application
     urls:
-    - dev/practicus-langfuse-26.4.2.tgz
+    - practicus-langfuse-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -782,20 +464,6 @@ entries:
     - practicus-langfuse-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:39.952466-08:00"
-    dependencies:
-    - name: langfuse
-      repository: https://langfuse.github.io/langfuse-k8s
-      version: 1.5.26
-    description: Practicus AI LangFuse
-    digest: 2da76cff73377d97877921f77c476ce9da573585b23a68a6e4695f46e0e61a55
-    name: practicus-langfuse
-    type: application
-    urls:
-    - dev/practicus-langfuse-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:38.253695-08:00"
     dependencies:
@@ -810,20 +478,6 @@ entries:
     - practicus-langfuse-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:39.924375-08:00"
-    dependencies:
-    - name: langfuse
-      repository: https://langfuse.github.io/langfuse-k8s
-      version: 1.5.22
-    description: Practicus AI LangFuse
-    digest: f8ff0e5e499cb311f65ca720a4c1c527f4d5ecd508aaa0ed5fe8176718e2fdfb
-    name: practicus-langfuse
-    type: application
-    urls:
-    - dev/practicus-langfuse-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
     appVersion: 25.5.4
     created: "2026-11-13T11:25:38.224901-08:00"
     dependencies:
@@ -836,20 +490,6 @@ entries:
     type: application
     urls:
     - practicus-langfuse-25.5.4.tgz
-    version: 25.5.4
-  - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:39.895644-08:00"
-    dependencies:
-    - name: langfuse
-      repository: https://langfuse.github.io/langfuse-k8s
-      version: 1.5.22
-    description: Practicus AI LangFuse
-    digest: d4ba77e42cf989a9df3f6acf5106735d33ac32560676bf4a28b393f025854571
-    name: practicus-langfuse
-    type: application
-    urls:
-    - dev/practicus-langfuse-25.5.4.tgz
     version: 25.5.4
   practicus-librechat:
   - apiVersion: v2
@@ -867,20 +507,6 @@ entries:
     - practicus-librechat-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:40.094287-08:00"
-    dependencies:
-    - name: librechat
-      repository: oci://ghcr.io/danny-avila/librechat-chart
-      version: 2.0.14
-    description: Practicus AI LibreChat
-    digest: 0d1274bb4546a2ef87c9d7f88414855f64a667479bbdb879e2c8d85c7d747693
-    name: practicus-librechat
-    type: application
-    urls:
-    - dev/practicus-librechat-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:38.373097-08:00"
     dependencies:
@@ -893,20 +519,6 @@ entries:
     type: application
     urls:
     - practicus-librechat-26.4.2.tgz
-    version: 26.4.2
-  - apiVersion: v2
-    appVersion: 26.4.2
-    created: "2026-11-13T11:25:40.070738-08:00"
-    dependencies:
-    - name: librechat
-      repository: oci://ghcr.io/danny-avila/librechat-chart
-      version: 2.0.7
-    description: Practicus AI LibreChat
-    digest: 70555974cbaa9c546dec263893926c19cb978ec1811b2f626c8061ffb8ccb745
-    name: practicus-librechat
-    type: application
-    urls:
-    - dev/practicus-librechat-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -923,20 +535,6 @@ entries:
     - practicus-librechat-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:40.052237-08:00"
-    dependencies:
-    - name: librechat
-      repository: oci://ghcr.io/danny-avila/librechat-chart
-      version: 2.0.2
-    description: Practicus AI LibreChat
-    digest: 23f420dfe566d16b890501760fc6f98cb8e2f294c0722d031d367eb1902e1b68
-    name: practicus-librechat
-    type: application
-    urls:
-    - dev/practicus-librechat-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:38.334688-08:00"
     dependencies:
@@ -949,20 +547,6 @@ entries:
     type: application
     urls:
     - practicus-librechat-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:40.033611-08:00"
-    dependencies:
-    - name: librechat
-      repository: oci://ghcr.io/danny-avila/librechat-chart
-      version: 2.0.2
-    description: Practicus AI LibreChat
-    digest: 8011095ba49a8b4d7d21c876ae98601b95a0d8d989de7a14490a299b3b8a699b
-    name: practicus-librechat
-    type: application
-    urls:
-    - dev/practicus-librechat-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
     appVersion: 25.5.4
@@ -978,20 +562,6 @@ entries:
     urls:
     - practicus-librechat-25.5.4.tgz
     version: 25.5.4
-  - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:40.015595-08:00"
-    dependencies:
-    - name: librechat
-      repository: oci://ghcr.io/danny-avila/librechat-chart
-      version: 2.0.0
-    description: Practicus AI LibreChat
-    digest: 6b13764d66453972a178c90d855307538b4e23c35da8274baa83b5a85bb36af6
-    name: practicus-librechat
-    type: application
-    urls:
-    - dev/practicus-librechat-25.5.4.tgz
-    version: 25.5.4
   practicus-migrate-console-db:
   - apiVersion: v2
     appVersion: 26.4.3
@@ -1004,16 +574,6 @@ entries:
     - practicus-migrate-console-db-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:40.096417-08:00"
-    description: Upgrades Practicus AI management console database
-    digest: 37953e471053e4171df4fea5bc125bbec1e033bf36aa6307f19f811fcb4df37b
-    name: practicus-migrate-console-db
-    type: application
-    urls:
-    - dev/practicus-migrate-console-db-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:40.096156-08:00"
     description: Upgrades Practicus AI management console database
@@ -1021,7 +581,7 @@ entries:
     name: practicus-migrate-console-db
     type: application
     urls:
-    - dev/practicus-migrate-console-db-26.4.2.tgz
+    - practicus-migrate-console-db-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -1034,16 +594,6 @@ entries:
     - practicus-migrate-console-db-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:40.095858-08:00"
-    description: Upgrades Practicus AI management console database
-    digest: 69c170867c07af8f5cf74a0c2890d6e50f35b58db77f8ebe1af6147afac88329
-    name: practicus-migrate-console-db
-    type: application
-    urls:
-    - dev/practicus-migrate-console-db-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:38.398413-08:00"
     description: Upgrades Practicus AI management console database
@@ -1054,16 +604,6 @@ entries:
     - practicus-migrate-console-db-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:40.095562-08:00"
-    description: Upgrades Practicus AI management console database
-    digest: dbf59b3bc30be96ae1df8703aacec637848484155fca18529a17f95bc41fb32b
-    name: practicus-migrate-console-db
-    type: application
-    urls:
-    - dev/practicus-migrate-console-db-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
     appVersion: 25.5.4
     created: "2026-11-13T11:25:40.095006-08:00"
     description: Upgrades Practicus AI management console database
@@ -1071,7 +611,7 @@ entries:
     name: practicus-migrate-console-db
     type: application
     urls:
-    - dev/practicus-migrate-console-db-25.5.4.tgz
+    - practicus-migrate-console-db-25.5.4.tgz
     version: 25.5.4
   - apiVersion: v2
     appVersion: 25.5.3
@@ -1099,20 +639,6 @@ entries:
     - practicus-milvus-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:40.432704-08:00"
-    dependencies:
-    - name: milvus
-      repository: https://zilliztech.github.io/milvus-helm/
-      version: 5.0.22
-    description: Practicus AI Milvus Service
-    digest: 3362bd547d516dd6731a2a1a493c419296377b5e996c092d6a7ca78817fd8b78
-    name: practicus-milvus
-    type: application
-    urls:
-    - dev/practicus-milvus-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:40.375499-08:00"
     dependencies:
@@ -1124,7 +650,7 @@ entries:
     name: practicus-milvus
     type: application
     urls:
-    - dev/practicus-milvus-26.4.2.tgz
+    - practicus-milvus-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -1141,20 +667,6 @@ entries:
     - practicus-milvus-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:40.319706-08:00"
-    dependencies:
-    - name: milvus
-      repository: https://zilliztech.github.io/milvus-helm/
-      version: 5.0.22
-    description: Practicus AI Milvus Service
-    digest: e4578f99dcf9625cd47adc32393efbe76fe51818e6c777b2615c0dc4627e1bb2
-    name: practicus-milvus
-    type: application
-    urls:
-    - dev/practicus-milvus-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:38.520684-08:00"
     dependencies:
@@ -1167,20 +679,6 @@ entries:
     type: application
     urls:
     - practicus-milvus-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:40.264026-08:00"
-    dependencies:
-    - name: milvus
-      repository: https://zilliztech.github.io/milvus-helm/
-      version: 5.0.15
-    description: Practicus AI Milvus Service
-    digest: 5db3a174f81d85325b0f4c46b62a3e362bb9d16129f6f17fb35f762bdd65b74a
-    name: practicus-milvus
-    type: application
-    urls:
-    - dev/practicus-milvus-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
     appVersion: 25.5.4
@@ -1197,20 +695,6 @@ entries:
     - practicus-milvus-25.5.4.tgz
     version: 25.5.4
   - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:40.207883-08:00"
-    dependencies:
-    - name: milvus
-      repository: https://zilliztech.github.io/milvus-helm/
-      version: 5.0.14
-    description: Practicus AI Milvus Service
-    digest: b89371266c53b5a084fad7b3fe8209a48e1e698bf934499724ad2a2a05045bb3
-    name: practicus-milvus
-    type: application
-    urls:
-    - dev/practicus-milvus-25.5.4.tgz
-    version: 25.5.4
-  - apiVersion: v2
     appVersion: 25.5.3
     created: "2026-11-13T11:25:40.151663-08:00"
     dependencies:
@@ -1222,7 +706,7 @@ entries:
     name: practicus-milvus
     type: application
     urls:
-    - dev/practicus-milvus-25.5.3.tgz
+    - practicus-milvus-25.5.3.tgz
     version: 25.5.3
   practicus-mlflow:
   - apiVersion: v2
@@ -1236,16 +720,6 @@ entries:
     - practicus-mlflow-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:40.435246-08:00"
-    description: Practicus AI MLflow Service
-    digest: 51c9313602c9f6047627b83581fb54968756fcd49ad0febafdabbbe3ebf2410b
-    name: practicus-mlflow
-    type: application
-    urls:
-    - dev/practicus-mlflow-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:40.434755-08:00"
     description: Practicus AI MLflow Service
@@ -1253,7 +727,7 @@ entries:
     name: practicus-mlflow
     type: application
     urls:
-    - dev/practicus-mlflow-26.4.2.tgz
+    - practicus-mlflow-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -1266,16 +740,6 @@ entries:
     - practicus-mlflow-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:40.434269-08:00"
-    description: Practicus AI MLflow Service
-    digest: d09cac3684e7a9db4b9bc99b3a4aab4eb9f023f5fc39306a64d07d4ad2996253
-    name: practicus-mlflow
-    type: application
-    urls:
-    - dev/practicus-mlflow-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:38.63354-08:00"
     description: Practicus AI MLflow Service
@@ -1286,16 +750,6 @@ entries:
     - practicus-mlflow-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:40.433781-08:00"
-    description: Practicus AI MLflow Service
-    digest: 586a1d17cd9f35bf77d0cab1e0e8f83a76db44cf2d04f6b56ac7f7cde68ef247
-    name: practicus-mlflow
-    type: application
-    urls:
-    - dev/practicus-mlflow-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
     appVersion: 25.5.4
     created: "2026-11-13T11:25:38.632714-08:00"
     description: Practicus AI MLflow Service
@@ -1304,16 +758,6 @@ entries:
     type: application
     urls:
     - practicus-mlflow-25.5.4.tgz
-    version: 25.5.4
-  - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:40.433312-08:00"
-    description: Practicus AI MLflow Service
-    digest: 289f87318c54c4bc9f898666654261796bcc44389d1fdbd64771c95d2377cd46
-    name: practicus-mlflow
-    type: application
-    urls:
-    - dev/practicus-mlflow-25.5.4.tgz
     version: 25.5.4
   practicus-neo4j:
   - apiVersion: v2
@@ -1328,7 +772,7 @@ entries:
     name: practicus-neo4j
     type: application
     urls:
-    - dev/practicus-neo4j-25.5.4.tgz
+    - practicus-neo4j-25.5.4.tgz
     version: 25.5.4
   practicus-nessie:
   - apiVersion: v2
@@ -1346,20 +790,6 @@ entries:
     - practicus-nessie-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:40.462563-08:00"
-    dependencies:
-    - name: nessie
-      repository: https://charts.projectnessie.org
-      version: 0.108.4
-    description: Practicus AI Nessie
-    digest: 5a2def8785f3695a3980552d6a53040ce58afe5efd34230575a590e06aca29db
-    name: practicus-nessie
-    type: application
-    urls:
-    - dev/practicus-nessie-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:40.457444-08:00"
     dependencies:
@@ -1371,7 +801,7 @@ entries:
     name: practicus-nessie
     type: application
     urls:
-    - dev/practicus-nessie-26.4.2.tgz
+    - practicus-nessie-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -1388,20 +818,6 @@ entries:
     - practicus-nessie-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:40.453555-08:00"
-    dependencies:
-    - name: nessie
-      repository: https://charts.projectnessie.org
-      version: 0.107.3
-    description: Practicus AI Nessie
-    digest: 0e29ff683bb0800ac02cf16717891120196fb5357af165faf3fca1cb419a4561
-    name: practicus-nessie
-    type: application
-    urls:
-    - dev/practicus-nessie-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:38.644363-08:00"
     dependencies:
@@ -1416,20 +832,6 @@ entries:
     - practicus-nessie-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:40.449245-08:00"
-    dependencies:
-    - name: nessie
-      repository: https://charts.projectnessie.org
-      version: 0.107.3
-    description: Practicus AI Nessie
-    digest: 8c5af2893ef06185683f1c5e90d6600730c7e71b5e0cc3b9601c0ec2929259db
-    name: practicus-nessie
-    type: application
-    urls:
-    - dev/practicus-nessie-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
     appVersion: 25.5.4
     created: "2026-11-13T11:25:38.639258-08:00"
     dependencies:
@@ -1442,20 +844,6 @@ entries:
     type: application
     urls:
     - practicus-nessie-25.5.4.tgz
-    version: 25.5.4
-  - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:40.445245-08:00"
-    dependencies:
-    - name: nessie
-      repository: https://charts.projectnessie.org
-      version: 0.107.3
-    description: Practicus AI Nessie
-    digest: 05c6872397e382b3fe28586e5fa2d85ee86760a22dc556ef52f0d14ead40a463
-    name: practicus-nessie
-    type: application
-    urls:
-    - dev/practicus-nessie-25.5.4.tgz
     version: 25.5.4
   practicus-nodered:
   - apiVersion: v2
@@ -1513,44 +901,6 @@ entries:
     - practicus-o11y-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:40.762157-08:00"
-    dependencies:
-    - alias: promstack
-      condition: promstack.enabled
-      name: kube-prometheus-stack
-      repository: https://prometheus-community.github.io/helm-charts
-      version: 91.4.0
-    - condition: loki.enabled
-      name: loki
-      repository: https://grafana.github.io/helm-charts
-      version: 7.3.0
-    - condition: tempo.enabled
-      name: tempo
-      repository: https://grafana.github.io/helm-charts
-      version: 1.24.4
-    - condition: pyroscope.enabled
-      name: pyroscope
-      repository: https://grafana.github.io/helm-charts
-      version: 2.3.1
-    - alias: fluentbit
-      condition: fluentbit.enabled
-      name: fluent-bit
-      repository: https://fluent.github.io/helm-charts
-      version: 0.58.2
-    - alias: metricsserver
-      condition: metricsserver.enabled
-      name: metrics-server
-      repository: https://kubernetes-sigs.github.io/metrics-server/
-      version: 3.14.0
-    description: Practicus AI Observability (o11y) Services
-    digest: eacf8da7c34fc490609f03f74b3fd87f5df5b7e98e3ea34811513e02df0a7583
-    name: practicus-o11y
-    type: application
-    urls:
-    - dev/practicus-o11y-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:40.684014-08:00"
     dependencies:
@@ -1586,7 +936,7 @@ entries:
     name: practicus-o11y
     type: application
     urls:
-    - dev/practicus-o11y-26.4.2.tgz
+    - practicus-o11y-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -1627,44 +977,6 @@ entries:
     - practicus-o11y-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:40.611229-08:00"
-    dependencies:
-    - alias: promstack
-      condition: promstack.enabled
-      name: kube-prometheus-stack
-      repository: https://prometheus-community.github.io/helm-charts
-      version: 83.5.0
-    - condition: loki.enabled
-      name: loki
-      repository: https://grafana.github.io/helm-charts
-      version: 6.55.0
-    - condition: tempo.enabled
-      name: tempo
-      repository: https://grafana.github.io/helm-charts
-      version: 1.24.4
-    - condition: pyroscope.enabled
-      name: pyroscope
-      repository: https://grafana.github.io/helm-charts
-      version: 1.20.3
-    - alias: fluentbit
-      condition: fluentbit.enabled
-      name: fluent-bit
-      repository: https://fluent.github.io/helm-charts
-      version: 0.56.0
-    - alias: metricsserver
-      condition: metricsserver.enabled
-      name: metrics-server
-      repository: https://kubernetes-sigs.github.io/metrics-server/
-      version: 3.13.0
-    description: Practicus AI Observability (o11y) Services
-    digest: 891e086d5a0910a74e9a6f71d55ae9ae6363cf6ec4433ccf589305a185929984
-    name: practicus-o11y
-    type: application
-    urls:
-    - dev/practicus-o11y-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:38.806652-08:00"
     dependencies:
@@ -1701,44 +1013,6 @@ entries:
     type: application
     urls:
     - practicus-o11y-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:40.540093-08:00"
-    dependencies:
-    - alias: promstack
-      condition: promstack.enabled
-      name: kube-prometheus-stack
-      repository: https://prometheus-community.github.io/helm-charts
-      version: 82.9.0
-    - condition: loki.enabled
-      name: loki
-      repository: https://grafana.github.io/helm-charts
-      version: 6.53.0
-    - condition: tempo.enabled
-      name: tempo
-      repository: https://grafana.github.io/helm-charts
-      version: 1.24.4
-    - condition: pyroscope.enabled
-      name: pyroscope
-      repository: https://grafana.github.io/helm-charts
-      version: 1.18.1
-    - alias: fluentbit
-      condition: fluentbit.enabled
-      name: fluent-bit
-      repository: https://fluent.github.io/helm-charts
-      version: 0.56.0
-    - alias: metricsserver
-      condition: metricsserver.enabled
-      name: metrics-server
-      repository: https://kubernetes-sigs.github.io/metrics-server/
-      version: 3.13.0
-    description: Practicus AI Observability (o11y) Services
-    digest: 9c5e71f7f6ce50255ce52d09c48f50213fdbe014a0fc3be1117e878966f0e638
-    name: practicus-o11y
-    type: application
-    urls:
-    - dev/practicus-o11y-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
     appVersion: 25.5.4
@@ -1790,16 +1064,6 @@ entries:
     - practicus-opa-25.5.1.tgz
     version: 25.5.1
   - apiVersion: v2
-    appVersion: 25.5.1
-    created: "2026-11-13T11:25:40.763027-08:00"
-    description: Practicus AI Open Policy Agent (OPA) Service
-    digest: 6ef587c116d0ce6785094526e6acfa81f376e8a73cd0b5af994c4daf024677dd
-    name: practicus-opa
-    type: application
-    urls:
-    - dev/practicus-opa-25.5.1.tgz
-    version: 25.5.1
-  - apiVersion: v2
     appVersion: 25.5.0
     created: "2026-11-13T11:25:39.103373-08:00"
     description: Practicus AI Open Policy Agent (OPA) Service
@@ -1808,16 +1072,6 @@ entries:
     type: application
     urls:
     - practicus-opa-25.5.0.tgz
-    version: 25.5.0
-  - apiVersion: v2
-    appVersion: 25.5.0
-    created: "2026-11-13T11:25:40.762599-08:00"
-    description: Practicus AI Open Policy Agent (OPA) Service
-    digest: 9f313f8dfc593ac2345ced17b8070430e2d703dba39b8f5ebfc1873b6bff4c90
-    name: practicus-opa
-    type: application
-    urls:
-    - dev/practicus-opa-25.5.0.tgz
     version: 25.5.0
   practicus-openmetadata:
   - apiVersion: v2
@@ -1838,23 +1092,6 @@ entries:
     - practicus-openmetadata-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:40.784517-08:00"
-    dependencies:
-    - name: openmetadata
-      repository: https://helm.open-metadata.org/
-      version: 2.0.7
-    - name: opensearch
-      repository: https://opensearch-project.github.io/helm-charts
-      version: 3.4.0
-    description: Practicus AI Open Metadata
-    digest: ff9aa57c398a2d95d1fe77a6f681c467bad785161de79b4cb6d4aec90a4fe38e
-    name: practicus-openmetadata
-    type: application
-    urls:
-    - dev/practicus-openmetadata-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:40.777805-08:00"
     dependencies:
@@ -1866,7 +1103,7 @@ entries:
     name: practicus-openmetadata
     type: application
     urls:
-    - dev/practicus-openmetadata-26.4.2.tgz
+    - practicus-openmetadata-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -1883,20 +1120,6 @@ entries:
     - practicus-openmetadata-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:40.774004-08:00"
-    dependencies:
-    - name: openmetadata
-      repository: https://helm.open-metadata.org/
-      version: 1.12.5
-    description: Practicus AI Open Metadata
-    digest: f1571f4057b8370fb3781867162fe5996d6e6538bbed6fdec91dfb339c412b43
-    name: practicus-openmetadata
-    type: application
-    urls:
-    - dev/practicus-openmetadata-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:39.118816-08:00"
     dependencies:
@@ -1911,20 +1134,6 @@ entries:
     - practicus-openmetadata-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:40.770117-08:00"
-    dependencies:
-    - name: openmetadata
-      repository: https://helm.open-metadata.org/
-      version: 1.11.12
-    description: Practicus AI Open Metadata
-    digest: edb7d83750a142ac55d77f21a8b622bfeb149cea574a33ea5f763330c337267a
-    name: practicus-openmetadata
-    type: application
-    urls:
-    - dev/practicus-openmetadata-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
     appVersion: 25.5.4
     created: "2026-11-13T11:25:39.113548-08:00"
     dependencies:
@@ -1937,20 +1146,6 @@ entries:
     type: application
     urls:
     - practicus-openmetadata-25.5.4.tgz
-    version: 25.5.4
-  - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:40.766643-08:00"
-    dependencies:
-    - name: openmetadata
-      repository: https://helm.open-metadata.org/
-      version: 1.11.12
-    description: Practicus AI Open Metadata
-    digest: 514f18511aa44a751539e51853f70be54c52a86e26fb994af46df28257c53a39
-    name: practicus-openmetadata
-    type: application
-    urls:
-    - dev/practicus-openmetadata-25.5.4.tgz
     version: 25.5.4
   - apiVersion: v2
     appVersion: 25.5.3
@@ -1983,21 +1178,6 @@ entries:
     - practicus-openmetadata-dependencies-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:40.915179-08:00"
-    dependencies:
-    - alias: openmetadatadependencies
-      name: openmetadata-dependencies
-      repository: https://helm.open-metadata.org/
-      version: 2.0.1
-    description: Practicus AI Open Metadata Dependencies
-    digest: bc7aabb8f3fae8424a772262b9a6460f99548cf705e022c2f6655d36b9b9f628
-    name: practicus-openmetadata-dependencies
-    type: application
-    urls:
-    - dev/practicus-openmetadata-dependencies-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:40.887685-08:00"
     dependencies:
@@ -2010,7 +1190,7 @@ entries:
     name: practicus-openmetadata-dependencies
     type: application
     urls:
-    - dev/practicus-openmetadata-dependencies-26.4.2.tgz
+    - practicus-openmetadata-dependencies-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -2028,21 +1208,6 @@ entries:
     - practicus-openmetadata-dependencies-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:40.862287-08:00"
-    dependencies:
-    - alias: openmetadatadependencies
-      name: openmetadata-dependencies
-      repository: https://helm.open-metadata.org/
-      version: 1.11.12
-    description: Practicus AI Open Metadata Dependencies
-    digest: 00e5374e79ddd081c11f1299ea19da023a86bae2b3520e05735afbd0eb12e017
-    name: practicus-openmetadata-dependencies
-    type: application
-    urls:
-    - dev/practicus-openmetadata-dependencies-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:39.208013-08:00"
     dependencies:
@@ -2058,21 +1223,6 @@ entries:
     - practicus-openmetadata-dependencies-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:40.836711-08:00"
-    dependencies:
-    - alias: openmetadatadependencies
-      name: openmetadata-dependencies
-      repository: https://helm.open-metadata.org/
-      version: 1.11.12
-    description: Practicus AI Open Metadata Dependencies
-    digest: d436af527ec9ecc0ad04220742f181cc2163840a050f983e41e4c87eef75e8a2
-    name: practicus-openmetadata-dependencies
-    type: application
-    urls:
-    - dev/practicus-openmetadata-dependencies-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
     appVersion: 25.5.4
     created: "2026-11-13T11:25:39.179566-08:00"
     dependencies:
@@ -2086,21 +1236,6 @@ entries:
     type: application
     urls:
     - practicus-openmetadata-dependencies-25.5.4.tgz
-    version: 25.5.4
-  - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:40.80954-08:00"
-    dependencies:
-    - alias: openmetadatadependencies
-      name: openmetadata-dependencies
-      repository: https://helm.open-metadata.org/
-      version: 1.11.12
-    description: Practicus AI Open Metadata Dependencies
-    digest: 998538ad5831de38445f0dce5dcf9d9b663decb4b825d5b565ef4df917c17178
-    name: practicus-openmetadata-dependencies
-    type: application
-    urls:
-    - dev/practicus-openmetadata-dependencies-25.5.4.tgz
     version: 25.5.4
   - apiVersion: v2
     appVersion: 25.5.3
@@ -2129,16 +1264,6 @@ entries:
     - practicus-pg-db-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:40.916455-08:00"
-    description: Practicus AI Cloud Native Postgresql Database
-    digest: 170944a3f5f958f957d87ca7c832184f5bccd5399764105fd2f11c6038a24530
-    name: practicus-pg-db
-    type: application
-    urls:
-    - dev/practicus-pg-db-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:40.916215-08:00"
     description: Practicus AI Cloud Native Postgresql Database
@@ -2146,7 +1271,7 @@ entries:
     name: practicus-pg-db
     type: application
     urls:
-    - dev/practicus-pg-db-26.4.2.tgz
+    - practicus-pg-db-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -2159,16 +1284,6 @@ entries:
     - practicus-pg-db-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:40.915975-08:00"
-    description: Practicus AI Cloud Native Postgresql Database
-    digest: 7d5a28b920469eae1fd387808b27f5f0fbbefdf2c688a42eb019501b4b2c0bfd
-    name: practicus-pg-db
-    type: application
-    urls:
-    - dev/practicus-pg-db-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:39.263295-08:00"
     description: Practicus AI Cloud Native Postgresql Database
@@ -2179,16 +1294,6 @@ entries:
     - practicus-pg-db-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:40.915726-08:00"
-    description: Practicus AI Cloud Native Postgresql Database
-    digest: 35b4da3b2535541c523c74cdf4b891684b4a6068e9223460727f74a48d274553
-    name: practicus-pg-db
-    type: application
-    urls:
-    - dev/practicus-pg-db-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
     appVersion: 25.5.4
     created: "2026-11-13T11:25:40.915474-08:00"
     description: Practicus AI Cloud Native Postgresql Database
@@ -2196,7 +1301,7 @@ entries:
     name: practicus-pg-db
     type: application
     urls:
-    - dev/practicus-pg-db-25.5.4.tgz
+    - practicus-pg-db-25.5.4.tgz
     version: 25.5.4
   practicus-prefect:
   - apiVersion: v2
@@ -2208,16 +1313,6 @@ entries:
     type: application
     urls:
     - practicus-prefect-25.5.4.tgz
-    version: 25.5.4
-  - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:40.91717-08:00"
-    description: Practicus AI Prefect Service
-    digest: f9d7c1b475713a56aee4fa23f04897049f61d7c6be99fe206862fedd1e23e7b6
-    name: practicus-prefect
-    type: application
-    urls:
-    - dev/practicus-prefect-25.5.4.tgz
     version: 25.5.4
   practicus-qdrant:
   - apiVersion: v2
@@ -2232,7 +1327,7 @@ entries:
     name: practicus-qdrant
     type: application
     urls:
-    - dev/practicus-qdrant-25.5.4.tgz
+    - practicus-qdrant-25.5.4.tgz
     version: 25.5.4
   - apiVersion: v2
     appVersion: 25.5.3
@@ -2246,7 +1341,7 @@ entries:
     name: practicus-qdrant
     type: application
     urls:
-    - dev/practicus-qdrant-25.5.3.tgz
+    - practicus-qdrant-25.5.3.tgz
     version: 25.5.3
   - apiVersion: v2
     appVersion: 25.5.2
@@ -2260,7 +1355,7 @@ entries:
     name: practicus-qdrant
     type: application
     urls:
-    - dev/practicus-qdrant-25.5.2.tgz
+    - practicus-qdrant-25.5.2.tgz
     version: 25.5.2
   - apiVersion: v2
     appVersion: 25.5.1
@@ -2274,7 +1369,7 @@ entries:
     name: practicus-qdrant
     type: application
     urls:
-    - dev/practicus-qdrant-25.5.1.tgz
+    - practicus-qdrant-25.5.1.tgz
     version: 25.5.1
   - apiVersion: v2
     appVersion: 25.5.0
@@ -2288,7 +1383,7 @@ entries:
     name: practicus-qdrant
     type: application
     urls:
-    - dev/practicus-qdrant-25.5.0.tgz
+    - practicus-qdrant-25.5.0.tgz
     version: 25.5.0
   practicus-rabbitmq:
   - apiVersion: v2
@@ -2302,16 +1397,6 @@ entries:
     - practicus-rabbitmq-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:40.92661-08:00"
-    description: Practicus AI RabbitMQ Cluster
-    digest: 429ef814ab5f116e4082b2b706592b98053d55eff5f5f811f920753e9059bc50
-    name: practicus-rabbitmq
-    type: application
-    urls:
-    - dev/practicus-rabbitmq-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:40.926348-08:00"
     description: Practicus AI RabbitMQ Cluster
@@ -2319,7 +1404,7 @@ entries:
     name: practicus-rabbitmq
     type: application
     urls:
-    - dev/practicus-rabbitmq-26.4.2.tgz
+    - practicus-rabbitmq-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -2332,16 +1417,6 @@ entries:
     - practicus-rabbitmq-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:40.926073-08:00"
-    description: Practicus AI RabbitMQ Cluster
-    digest: 7565afc5f9597a9d4d2b856ebe9472c21572bcb943d0e1ab24289ea2049fdc2f
-    name: practicus-rabbitmq
-    type: application
-    urls:
-    - dev/practicus-rabbitmq-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:39.267549-08:00"
     description: Practicus AI RabbitMQ Cluster
@@ -2352,16 +1427,6 @@ entries:
     - practicus-rabbitmq-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:40.925744-08:00"
-    description: Practicus AI RabbitMQ Cluster
-    digest: 274a749c17c778ceda8bf611c3b27bc1709dd88a343a5960dba682c364e3afae
-    name: practicus-rabbitmq
-    type: application
-    urls:
-    - dev/practicus-rabbitmq-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
     appVersion: 25.5.4
     created: "2026-11-13T11:25:40.924833-08:00"
     description: Practicus AI RabbitMQ Cluster
@@ -2369,7 +1434,7 @@ entries:
     name: practicus-rabbitmq
     type: application
     urls:
-    - dev/practicus-rabbitmq-25.5.4.tgz
+    - practicus-rabbitmq-25.5.4.tgz
     version: 25.5.4
   - apiVersion: v2
     appVersion: 25.5.3
@@ -2404,27 +1469,6 @@ entries:
     - practicus-redis-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:40.9956-08:00"
-    dependencies:
-    - condition: redis.enabled
-      name: redis
-      repository: oci://registry-1.docker.io/bitnamicharts
-      version: 24.0.0
-    - alias: redisCluster
-      condition: redisCluster.enabled
-      name: redis-cluster
-      repository: oci://registry-1.docker.io/bitnamicharts
-      version: 13.0.4
-    description: Practicus AI Redis Helm Chart Helper (not provided as a service,
-      compliant with BSL1.1)
-    digest: 0ff33ef62ae7a3aa4ed79db3a19641c6a21ee3c6dbb34a24f6e36fa468d651cc
-    name: practicus-redis
-    type: application
-    urls:
-    - dev/practicus-redis-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:40.982225-08:00"
     dependencies:
@@ -2443,7 +1487,7 @@ entries:
     name: practicus-redis
     type: application
     urls:
-    - dev/practicus-redis-26.4.2.tgz
+    - practicus-redis-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -2467,27 +1511,6 @@ entries:
     - practicus-redis-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:40.967895-08:00"
-    dependencies:
-    - condition: redis.enabled
-      name: redis
-      repository: oci://registry-1.docker.io/bitnamicharts
-      version: 24.0.0
-    - alias: redisCluster
-      condition: redisCluster.enabled
-      name: redis-cluster
-      repository: oci://registry-1.docker.io/bitnamicharts
-      version: 13.0.4
-    description: Practicus AI Redis Helm Chart Helper (not provided as a service,
-      compliant with BSL1.1)
-    digest: d59994f02e2a32fc78d91109d49a34f5cd89319a2ddfcd6ce2dd8c9587e9794a
-    name: practicus-redis
-    type: application
-    urls:
-    - dev/practicus-redis-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:39.298416-08:00"
     dependencies:
@@ -2507,27 +1530,6 @@ entries:
     type: application
     urls:
     - practicus-redis-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:40.954331-08:00"
-    dependencies:
-    - condition: redis.enabled
-      name: redis
-      repository: oci://registry-1.docker.io/bitnamicharts
-      version: 24.0.0
-    - alias: redisCluster
-      condition: redisCluster.enabled
-      name: redis-cluster
-      repository: oci://registry-1.docker.io/bitnamicharts
-      version: 13.0.4
-    description: Practicus AI Redis Helm Chart Helper (not provided as a service,
-      compliant with BSL1.1)
-    digest: 363adcb25bd9ace2d41f530b01b482a005137235537eaed7436b71e0f5c97ddc
-    name: practicus-redis
-    type: application
-    urls:
-    - dev/practicus-redis-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
     appVersion: 25.5.4
@@ -2550,27 +1552,6 @@ entries:
     urls:
     - practicus-redis-25.5.4.tgz
     version: 25.5.4
-  - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:40.940275-08:00"
-    dependencies:
-    - condition: redis.enabled
-      name: redis
-      repository: oci://registry-1.docker.io/bitnamicharts
-      version: 24.0.0
-    - alias: redisCluster
-      condition: redisCluster.enabled
-      name: redis-cluster
-      repository: oci://registry-1.docker.io/bitnamicharts
-      version: 13.0.4
-    description: Practicus AI Redis Helm Chart Helper (not provided as a service,
-      compliant with BSL1.1)
-    digest: 70dcb75b114871188f686429f4d11f6813326e94127e98fe5e4e3e9ba3335974
-    name: practicus-redis
-    type: application
-    urls:
-    - dev/practicus-redis-25.5.4.tgz
-    version: 25.5.4
   practicus-rustfs:
   - apiVersion: v2
     appVersion: 26.4.3
@@ -2587,20 +1568,6 @@ entries:
     - practicus-rustfs-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:41.005313-08:00"
-    dependencies:
-    - name: rustfs
-      repository: https://charts.rustfs.com/
-      version: 0.0.94
-    description: Practicus AI Rustfs Service
-    digest: defa241c596db3079c8aae5f91f70a2c97b9f736972635430001cf1457de296f
-    name: practicus-rustfs
-    type: application
-    urls:
-    - dev/practicus-rustfs-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:41.003454-08:00"
     dependencies:
@@ -2612,7 +1579,7 @@ entries:
     name: practicus-rustfs
     type: application
     urls:
-    - dev/practicus-rustfs-26.4.2.tgz
+    - practicus-rustfs-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -2629,20 +1596,6 @@ entries:
     - practicus-rustfs-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:41.00176-08:00"
-    dependencies:
-    - name: rustfs
-      repository: https://charts.rustfs.com/
-      version: 0.0.94
-    description: Practicus AI Rustfs Service
-    digest: 3836c0f2a1d167baa2f830756cceca1843cc559aa6c82f73f5ea0a873a53f6e3
-    name: practicus-rustfs
-    type: application
-    urls:
-    - dev/practicus-rustfs-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:39.331668-08:00"
     dependencies:
@@ -2655,20 +1608,6 @@ entries:
     type: application
     urls:
     - practicus-rustfs-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:41.000052-08:00"
-    dependencies:
-    - name: rustfs
-      repository: https://charts.rustfs.com/
-      version: 0.0.85
-    description: Practicus AI Rustfs Service
-    digest: 935008ec34e5433f3ca73a1729185cd2daefd3db1ac7558499ab815bc9453e60
-    name: practicus-rustfs
-    type: application
-    urls:
-    - dev/practicus-rustfs-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
     appVersion: 25.5.4
@@ -2684,20 +1623,6 @@ entries:
     urls:
     - practicus-rustfs-25.5.4.tgz
     version: 25.5.4
-  - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:40.998516-08:00"
-    dependencies:
-    - name: rustfs
-      repository: https://charts.rustfs.com/
-      version: 0.0.85
-    description: Practicus AI Rustfs Service
-    digest: 1510302770cdf12dae4affb39a2539e46b8801874343d75cfe6580d0414d59b4
-    name: practicus-rustfs
-    type: application
-    urls:
-    - dev/practicus-rustfs-25.5.4.tgz
-    version: 25.5.4
   practicus-simpleobj:
   - apiVersion: v2
     appVersion: 25.5.4
@@ -2707,7 +1632,7 @@ entries:
     name: practicus-simpleobj
     type: application
     urls:
-    - dev/practicus-simpleobj-25.5.4.tgz
+    - practicus-simpleobj-25.5.4.tgz
     version: 25.5.4
   practicus-superset:
   - apiVersion: v2
@@ -2725,20 +1650,6 @@ entries:
     - practicus-superset-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:41.080856-08:00"
-    dependencies:
-    - name: superset
-      repository: https://apache.github.io/superset
-      version: 0.22.8
-    description: Practicus AI Superset
-    digest: 39b47e5752f1e1a8b50fbc2f63a788391bb78acebc00b9633aaac495ddbe8767
-    name: practicus-superset
-    type: application
-    urls:
-    - dev/practicus-superset-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:41.064001-08:00"
     dependencies:
@@ -2750,7 +1661,7 @@ entries:
     name: practicus-superset
     type: application
     urls:
-    - dev/practicus-superset-26.4.2.tgz
+    - practicus-superset-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -2767,20 +1678,6 @@ entries:
     - practicus-superset-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:41.048583-08:00"
-    dependencies:
-    - name: superset
-      repository: https://apache.github.io/superset
-      version: 0.15.2
-    description: Practicus AI Superset
-    digest: 3bf837bbef41639318a11cda94ba5553e0aa918db436ea74618954da72e17c5e
-    name: practicus-superset
-    type: application
-    urls:
-    - dev/practicus-superset-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:39.366746-08:00"
     dependencies:
@@ -2795,20 +1692,6 @@ entries:
     - practicus-superset-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:41.035027-08:00"
-    dependencies:
-    - name: superset
-      repository: https://apache.github.io/superset
-      version: 0.15.2
-    description: Practicus AI Superset
-    digest: 7a0fdd16bf05f37d5ef93beb7462fdbff0f4030cd642c8ea2f2ced76fc60b31b
-    name: practicus-superset
-    type: application
-    urls:
-    - dev/practicus-superset-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
     appVersion: 25.5.4
     created: "2026-11-13T11:25:39.350578-08:00"
     dependencies:
@@ -2821,20 +1704,6 @@ entries:
     type: application
     urls:
     - practicus-superset-25.5.4.tgz
-    version: 25.5.4
-  - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:41.020102-08:00"
-    dependencies:
-    - name: superset
-      repository: https://apache.github.io/superset
-      version: 0.15.2
-    description: Practicus AI Superset
-    digest: ffba2b3f3f6da0ea708db447eaa6c2c9f4f69232ca73dc44bc6dc423b1625876
-    name: practicus-superset
-    type: application
-    urls:
-    - dev/practicus-superset-25.5.4.tgz
     version: 25.5.4
   practicus-trino:
   - apiVersion: v2
@@ -2852,20 +1721,6 @@ entries:
     - practicus-trino-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:41.095611-08:00"
-    dependencies:
-    - name: trino
-      repository: https://trinodb.github.io/charts
-      version: 1.42.2
-    description: Practicus AI Trino
-    digest: 616125c061ce5b447ecf66309904b0f6302924026fe909902bdb6bc6e2c086b2
-    name: practicus-trino
-    type: application
-    urls:
-    - dev/practicus-trino-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:41.09271-08:00"
     dependencies:
@@ -2877,7 +1732,7 @@ entries:
     name: practicus-trino
     type: application
     urls:
-    - dev/practicus-trino-26.4.2.tgz
+    - practicus-trino-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -2894,20 +1749,6 @@ entries:
     - practicus-trino-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:41.089783-08:00"
-    dependencies:
-    - name: trino
-      repository: https://trinodb.github.io/charts
-      version: 1.42.1
-    description: Practicus AI Trino
-    digest: e970fef353a0031e61bdfa402301d894f68182cf6214123d6232a418969b46ea
-    name: practicus-trino
-    type: application
-    urls:
-    - dev/practicus-trino-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:39.406712-08:00"
     dependencies:
@@ -2922,20 +1763,6 @@ entries:
     - practicus-trino-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:41.086402-08:00"
-    dependencies:
-    - name: trino
-      repository: https://trinodb.github.io/charts
-      version: 1.42.1
-    description: Practicus AI Trino
-    digest: c8724d0b722fc11201916639a77c1e68432254fbe1cec587d3d2319ae5224d9a
-    name: practicus-trino
-    type: application
-    urls:
-    - dev/practicus-trino-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
     appVersion: 25.5.4
     created: "2026-11-13T11:25:39.403333-08:00"
     dependencies:
@@ -2948,20 +1775,6 @@ entries:
     type: application
     urls:
     - practicus-trino-25.5.4.tgz
-    version: 25.5.4
-  - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:41.083626-08:00"
-    dependencies:
-    - name: trino
-      repository: https://trinodb.github.io/charts
-      version: 1.42.1
-    description: Practicus AI Trino
-    digest: fba2e52e4ef2ef9faa3ead293b3d2cdfba034d9c6397395143741b7b309a74db
-    name: practicus-trino
-    type: application
-    urls:
-    - dev/practicus-trino-25.5.4.tgz
     version: 25.5.4
   practicus-zammad:
   - apiVersion: v2
@@ -2979,20 +1792,6 @@ entries:
     - practicus-zammad-26.4.3.tgz
     version: 26.4.3
   - apiVersion: v2
-    appVersion: 26.4.3
-    created: "2026-11-13T11:25:41.270118-08:00"
-    dependencies:
-    - name: zammad
-      repository: https://zammad.github.io/zammad-helm
-      version: 15.4.2
-    description: Practicus AI Zammad Ticket Service
-    digest: b8c27a5caffc766482b07cb0ee074d20ea79bd8f978c627d2151a90c1c71d6f6
-    name: practicus-zammad
-    type: application
-    urls:
-    - dev/practicus-zammad-26.4.3.tgz
-    version: 26.4.3
-  - apiVersion: v2
     appVersion: 26.4.2
     created: "2026-11-13T11:25:41.235231-08:00"
     dependencies:
@@ -3004,7 +1803,7 @@ entries:
     name: practicus-zammad
     type: application
     urls:
-    - dev/practicus-zammad-26.4.2.tgz
+    - practicus-zammad-26.4.2.tgz
     version: 26.4.2
   - apiVersion: v2
     appVersion: 26.4.1
@@ -3021,20 +1820,6 @@ entries:
     - practicus-zammad-26.4.1.tgz
     version: 26.4.1
   - apiVersion: v2
-    appVersion: 26.4.1
-    created: "2026-11-13T11:25:41.201597-08:00"
-    dependencies:
-    - name: zammad
-      repository: https://zammad.github.io/zammad-helm
-      version: 15.4.2
-    description: Practicus AI Zammad Ticket Service
-    digest: 0f57f543f796e2ec9c95e570b7fb59b6f2a8a2a1134c100320327496ccb8f987
-    name: practicus-zammad
-    type: application
-    urls:
-    - dev/practicus-zammad-26.4.1.tgz
-    version: 26.4.1
-  - apiVersion: v2
     appVersion: 26.4.0
     created: "2026-11-13T11:25:39.488881-08:00"
     dependencies:
@@ -3049,20 +1834,6 @@ entries:
     - practicus-zammad-26.4.0.tgz
     version: 26.4.0
   - apiVersion: v2
-    appVersion: 26.4.0
-    created: "2026-11-13T11:25:41.165515-08:00"
-    dependencies:
-    - name: zammad
-      repository: https://zammad.github.io/zammad-helm
-      version: 15.4.2
-    description: Practicus AI Zammad Ticket Service
-    digest: a67d2f423378e0aab8ec4ae908456d0fbec79b0e333528078683f98d0e465a42
-    name: practicus-zammad
-    type: application
-    urls:
-    - dev/practicus-zammad-26.4.0.tgz
-    version: 26.4.0
-  - apiVersion: v2
     appVersion: 25.5.4
     created: "2026-11-13T11:25:39.450954-08:00"
     dependencies:
@@ -3075,19 +1846,5 @@ entries:
     type: application
     urls:
     - practicus-zammad-25.5.4.tgz
-    version: 25.5.4
-  - apiVersion: v2
-    appVersion: 25.5.4
-    created: "2026-11-13T11:25:41.130074-08:00"
-    dependencies:
-    - name: zammad
-      repository: https://zammad.github.io/zammad-helm
-      version: 15.4.2
-    description: Practicus AI Zammad Ticket Service
-    digest: 086e3c5a2718b637f08ae10f11d1c6a9d8081270c75c5019e49cc970b32b3a6d
-    name: practicus-zammad
-    type: application
-    urls:
-    - dev/practicus-zammad-25.5.4.tgz
     version: 25.5.4
 generated: "2026-11-13T11:25:37.944132-08:00"
